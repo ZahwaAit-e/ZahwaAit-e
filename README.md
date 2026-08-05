@@ -16,13 +16,13 @@ Here are some ideas to get you started:
 -->
 # About Me 👨‍💻
 
-🎓 Computing & IT Student @ University of Strathclyde | 🚀 Tech Innovator  
+🎓Recent Software Engineering Graduate from the University of Strathclyde | 🚀 Tech Founder  
 
 I’m an early-career Software Engineer and MSc Advanced Computer Science student focused on building intelligent developer tools that make problem-solving more effective — not just faster.
 
 My work sits at the intersection of AI, software engineering, and real-world usability. I’m especially interested in how large language models can support developers in a way that strengthens understanding rather than replacing thinking.
 
-Recently, I’ve been developing an AI-powered VS Code debugging assistant that delivers context-aware guidance tailored to a developer’s experience level. The goal isn’t to hand out answers — it’s to help people learn how to think through problems like engineers.
+Recently, I’ve been developing an AI-powered VS Code debugging assistant that delivers context-aware guidance tailored to a developer’s experience level. The goal isn’t to hand out answers, but to help people learn how to think through problems like engineers.
 
 Technically, I work across Python-based tooling, backend systems, API integrations, and full-stack development, with growing experience in LLM integration, prompt design, and building reliable software workflows.
 
