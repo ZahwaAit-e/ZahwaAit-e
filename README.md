@@ -27,7 +27,7 @@ Recently, I’ve been developing an AI-powered VS Code debugging assistant that 
 Technically, I work across Python-based tooling, backend systems, API integrations, and full-stack development, with growing experience in LLM integration, prompt design, and building reliable software workflows.
 
 I’m driven by a simple idea:
-Great software doesn’t just work — it helps people work better.
+Great software doesn’t just work, it helps people work better.
 
 Currently diving deep into AI while expanding my toolkit through hands-on projects.
 
