@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 
 🎓Recent Software Engineering Graduate from the University of Strathclyde | 🚀 Tech Founder  
 
-I’m an early-career Software Engineer and MSc Advanced Computer Science student focused on building intelligent developer tools that make problem-solving more effective — not just faster.
+I’m an early-career Software Engineer and MSc Advanced Computer Science student focused on building intelligent developer tools that make problem-solving more effective, not just faster.
 
 My work sits at the intersection of AI, software engineering, and real-world usability. I’m especially interested in how large language models can support developers in a way that strengthens understanding rather than replacing thinking.
 
